@@ -55,3 +55,5 @@ code insert_data.sh
 chmod +x insert_data.sh queries.sh
 ./insert_data.sh
 ./queries.sh
+git init
+git add .
